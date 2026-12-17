@@ -1,22 +1,51 @@
-## ☰ About Me
-I specialize in Cybersecurity and IT, with a focus on electrical and software projects during my free time. Additionally, I actively participate in Capture The Flag (CTF) challenges.
+<h1 align="center">Berk "Dwayne" Onsoy</h1>
+<p align="center"><b>Penetration Tester · Systems Programmer · CTF Player</b></p>
 
-## <img src="https://github.com/r00tbl4ck/r00tbl4ck/assets/115922670/08ce2b74-3165-4ba2-a877-7c6158fc013e" width="35" height="35"> Socials
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/berk-onsoy) [![Medium](https://img.shields.io/badge/Medium-12100E?logo=medium&logoColor=white)](https://medium.com/@r00tbl4ck) [![Biography](https://img.shields.io/badge/Biography-%230f88a6?link=https%3A%2F%2Felitepentest.com%2F
-)](https://elitepentest.com/)
- [![HackerRank](https://img.shields.io/badge/HackerRank-black?link=https%3A%2F%2Fwww.hackerrank.com%2Fprofile%2Fr00tbl4ck)](https://www.hackerrank.com/profile/r00tbl4ck) [![TryHackMe](https://img.shields.io/badge/TryHackMe-red?link=https%3A%2F%2Ftryhackme.com%2Fp%2Fr00tbl4ck)](https://tryhackme.com/p/r00tbl4ck) [![LeetCode](https://img.shields.io/badge/LeetCode-yellow?link=https%3A%2F%2Fleetcode.com%2Fr00tbl4ck%2F)](https://leetcode.com/r00tbl4ck/) 
-
-
-# 💻 Tech Stack
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Shell Script](https://img.shields.io/badge/shell_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-%2300000f.svg?style=for-the-badge&logo=mysql&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![Cisco](https://img.shields.io/badge/cisco-%23049fd9.svg?style=for-the-badge&logo=cisco&logoColor=black)
-# 📊 GitHub Stats
-![](https://github-readme-stats.vercel.app/api?username=r00tbl4ck&theme=dark&hide_border=true&include_all_commits=true&count_private=false)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=r00tbl4ck&theme=dark&hide_border=true)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=r00tbl4ck&theme=dark&hide_border=true&include_all_commits=true&count_private=false&layout=compact&exclude=Makefile&exclude=*.mk&exclude=*.make&exclude=build&exclude=*.sh&exclude=*.bash&exclude=*.cmake)
-
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark)
+<p align="center">
+  <a href="https://elitepentest.com"><img src="https://img.shields.io/badge/Website-elitepentest.com-0f88a6?style=flat-square" alt="Website"></a>
+  <a href="https://linkedin.com/in/berk-onsoy"><img src="https://img.shields.io/badge/LinkedIn-berk--onsoy-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://medium.com/@r00tbl4ck"><img src="https://img.shields.io/badge/Medium-@r00tbl4ck-12100E?style=flat-square&logo=medium&logoColor=white" alt="Medium"></a>
+  <a href="https://tryhackme.com/p/r00tbl4ck"><img src="https://img.shields.io/badge/TryHackMe-r00tbl4ck-C11111?style=flat-square&logo=tryhackme&logoColor=white" alt="TryHackMe"></a>
+</p>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=r00tbl4ck&icon=5&color=12)](https://visitcount.itsvg.in)
+
+### About
+
+I'm a Computer Science student and junior penetration tester working toward red-team operations.
+I like working close to the metal: C++, x86 assembly, Linux internals, and understanding how software
+breaks so I can explain how to make it stronger.
+
+- 🔐 **Offensive security:** web and network pentesting, CTFs, red-team training
+- ⚙️ **Low-level programming:** C++20, x86 assembly, game memory internals, reverse engineering
+- 🐧 **Daily driver:** Arch Linux, Bash, Git, CMake
+- 🌍 **Languages:** English, Turkish
+
+### Featured projects
+
+| Project | What it is | Stack |
+|---|---|---|
+| [**NumberMemory**](https://github.com/r00tbl4ck/NumberMemory) | Glitch-styled memory game with 15 stacking "curses", a hack-intrusion minigame, and a deadline-based timer engine. Full test suite. | C++20 · SDL3 · CMake |
+| [**Game-hacking**](https://github.com/r00tbl4ck/Game-hacking) | Memory-manipulation experiments against AssaultCube: reading and patching process memory. | C++ · WinAPI |
+| [**x86-Assembly-projects**](https://github.com/r00tbl4ck/x86-Assembly-projects) | Hand-written x86 routines: array reversal, factorial, pointer arithmetic. | x86 ASM |
+| [**CPP_Projects**](https://github.com/r00tbl4ck/CPP_Projects) | Algorithms and utilities: sieve, Euclid, Morse, password generator, and more. | C++ |
+
+### Tech
+
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Assembly](https://img.shields.io/badge/x86_Assembly-654FF0?style=flat-square&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-121011?style=flat-square&logo=gnubash&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![CMake](https://img.shields.io/badge/CMake-064F8C?style=flat-square&logo=cmake&logoColor=white)
+![Cisco](https://img.shields.io/badge/Cisco-1BA0D7?style=flat-square&logo=cisco&logoColor=white)
+
+<details>
+<summary><b>GitHub stats</b></summary>
+<br>
+
+![Stats](https://github-readme-stats.vercel.app/api?username=r00tbl4ck&theme=github_dark&hide_border=true&show_icons=true)
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=r00tbl4ck&theme=github_dark&hide_border=true&layout=compact)
+
+</details>
